@@ -1,0 +1,26 @@
+[
+  {
+    "beneficiary": "0x1111111111111111111111111111111111111111",
+    "category": "Team",
+    "amount": "15000000000000000000000000",
+    "cliffMonths": 6,
+    "durationMonths": 24,
+    "revocable": false
+  },
+  {
+    "beneficiary": "0x2222222222222222222222222222222222222222",
+    "category": "Advisor",
+    "amount": "5000000000000000000000000",
+    "cliffMonths": 3,
+    "durationMonths": 12,
+    "revocable": true
+  },
+  {
+    "beneficiary": "0x3333333333333333333333333333333333333333",
+    "category": "Ecosystem",
+    "amount": "20000000000000000000000000",
+    "cliffMonths": 3,
+    "durationMonths": 24,
+    "revocable": false
+  }
+]
